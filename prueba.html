@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TurboNet – La velocidad que necesitas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <img src="turbonetlogo.png" alt="TurboNet-logo" width="8%"/>
+    <nav>
+      <a href="#planes">Planes</a>
+      <a href="#ventajas">Ventajas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>¡Con TurboNet señal en toda tu casa!</h1>
+      <img src="turbonetlogo.png" alt="TurboNet-logo" style="display:block;margin:0 auto 20px auto;width:720px;max-width:70%;" />
+      <p>La Fibra óptica con la velocidad que necesitas.</p>
+      <button onclick="scrollToSection('planes')">Ver planes</button>
+    </section>
+    <br>
+    <br>
+    <section id="planes">
+      <h2>Planes a tu medida</h2>
+      <div class="slider-window">  
+        <button class="slider-arrow left" onclick="moveSlider(-1)">&#8592;</button>
+        <div class="planes-container" id="planes-container">
+          <div class="plan-card">
+            <h3>Turbo 1000</h3>
+            <p>100 Mbps por <strong>$15.50*</strong> + IVA (1 mes)</p>
+            <ul>
+              <li>Booster: 1 zonas Wi‑Fi</li>
+              <li>Gift-Card de Google </li>
+              <li>Despues de la promocion a: $18 + IVA</li>
+              <br>
+              <br>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=turbo-1000'">Contratar</button>
+          </div>
+          <div class="plan-card">
+            <h3>Turbo 2000</h3>
+            <p>300 Mbps por <strong>$18.50*</strong> + IVA (3 meses)</p>
+            <ul>
+              <li>Booster: 1 zonas Wi‑Fi</li>
+              <li>Gift-Card de Google </li>
+              <li>Despues de la promocion a: $20 + IVA</li>
+              <br>
+              <br>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=turbo-2000'">Contratar</button>
+          </div>
+          <div class="plan-card">
+            <h3>Turbo 3000</h3>
+            <p>500 Mbps por <strong>$20.50*</strong> + IVA (3 meses)</p>
+            <ul>
+              <li>Booster: 1 zonas Wi‑Fi</li>
+              <li>HBO MAX 1 mes </li> 
+              <li>Despues de la promocion a: $25 + IVA</li>
+              <br>
+              <br>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=turbo-3000'">Contratar</button>
+          </div>
+          <div class="plan-card">
+            <h3>Fast Turbo</h3>
+            <p>1000 Mbps por <strong>$31.50*</strong> + IVA (6 meses)</p>
+            <ul>
+              <li>Booster: 2 zonas Wi‑Fi</li>
+              <li>HBO-MAX 3 meses </li>
+              <li>Despues de la promocion a: $45 + IVA</li>
+              <br>
+              <br>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=fast-turbo'">Contratar</button>
+          </div>
+          <div class="plan-card">
+            <h3>Turbo Master</h3>
+            <p>2500 Mbps por <strong>$50.50*</strong> + IVA (9 meses)</p>
+            <ul>
+              <li>Booster: 5 zonas Wi‑Fi</li>
+              <li>HBO-MAX 6 meses </li>
+              <li>Despues de la promocion a: $70 + IVA</li>
+              <br>
+              <br>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=turbo-master'">Contratar</button>
+          </div>
+          <div class="plan-card">
+            <h3>Turbo Pro</h3>
+            <p>5000 Mbps por <strong>$85.50*</strong> + IVA (12 meses)</p>
+            <ul>
+              <li>Booster: 8 zonas Wi‑Fi</li>
+              <li>HBO-MAX 12 meses </li>
+              <li>Despues de la promocion a: $110 + IVA</li>
+              <li>Valido solo para: Quito, Guayaquil y Manta </li>
+            </ul>
+            <button onclick="location.href='contratar.html?plan=turbo-pro'">Contratar</button>
+          </div>
+          <!-- Repite plan-card para otros planes -->
+        </div>
+        <button class="slider-arrow right" onclick="moveSlider(1)">&#8594;</button>
+      </div>
+      <div class="destacado">
+        Nuestro servicio de Internet de alta velocidad es la mejor inversión para tener conexión ilimitada desde varios dispositivos.
+        <br>
+        <br>
+        <button>Aplican terminos y condiciones.</button>
+      </div>
+    </section>
+
+    <section id="ventajas">
+      <h2>Ventajas de TurboNet</h2>
+      <div class="ventajas-container">
+        <div class="ventajas-list">
+          <ul>
+            <li>Velocidades simétricas – baja latencia para gaming.</li>
+            <li>Soporte 24/7 y conexión directa a servidores de juego.</li>
+            <li>Promociones: Gift Cards, booster y más.</li>
+          </ul>
+        </div>
+      <br>
+        
+        <div class="noticias-turbonet">
+          <h3>Lo último en TurboNet</h3>
+          
+          <div class="noticia-card">
+            <h4>TurboNet potencia la industria gamer con planes especializados</h4>
+            <p class="noticia-fecha">30 Septiembre 2024</p>
+            <p>En 2024, la industria del gaming alcanzará los 3,400 millones de jugadores a nivel mundial. América Latina es uno de los mercados de mayor crecimiento, con una proyección del 6.2% este año. Con nuestros planes Gamer Plus, ofrecemos la mejor experiencia de juego profesional con baja latencia y conexión directa a servidores.</p>
+          </div>
+          
+          <div class="noticia-card">
+            <h4>Noches más rápidas con la fibra óptica de TurboNet</h4>
+            <p class="noticia-fecha">15 Noviembre 2023</p>
+            <p>¿Imaginas contar con un servicio de internet donde la velocidad se amplíe cuando más lo necesitas? Eso sucede en los hogares con nuestra tecnología de punta. TurboNet ajusta automáticamente el ancho de banda según tu consumo real.</p>
+          </div>
+          
+          <div class="noticia-card">
+            <h4>Conexión estable con fibra óptica TurboNet</h4>
+            <p class="noticia-fecha">28 Agosto 2023</p>
+            <p>Nuestra fibra óptica FTTH ofrece alta velocidad y estabilidad para tu hogar o empresa, superando alternativas como el cable de cobre o WiFi convencional. La tecnología GPON garantiza señal constante sin interrupciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section id="contacto">
+  <h2>Contáctanos</h2>
+  <div style="width:100%;max-width:500px;margin:0 auto 30px auto;">
+    <iframe
+      width="100%"
+      height="300"
+      style="border:0;border-radius:12px;"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3730.5936336709105!2d-110.30677402464848!3d24.15319207319385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86afd3661f986903%3A0xa6922ab21391ea6e!2sInternet%20Turbonet!5e1!3m2!1ses-419!2sec!4v1752521098565!5m2!1ses-419!2sec">
+    </iframe>
+  </div>
+  <form id="contact-form">
+    <input type="text" name="nombre" placeholder="Nombre y Apellido" required/>
+    <input type="tel" name="telefono" placeholder="Teléfono" required/>
+    <input type="email" name="email" placeholder="Correo" required/>
+    <button type="submit">Enviar</button>
+  </form>
+  <div id="form-msg"></div>
+  </section>
+  </main>
+
+  <footer>
+    <p>© 2025 TurboNet – Todos los derechos reservados.</p>
+  </footer> 
+
+  <!-- Container for n8n chat widget -->
+  <div id="n8n-chat"></div>
+
+  <script src="scripts.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+    <script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+  createChat({
+  webhookUrl: 'https://johandryvil2.app.n8n.cloud/webhook/6142c467-e20c-44b8-9746-84e6bd653ff5/chat',
+  webhookConfig: {
+    method: 'POST',
+    headers: {}
+  },
+  target: '#n8n-chat',
+  mode: 'window',
+  chatInputKey: 'chatInput',
+  chatSessionKey: 'sessionId',
+  loadPreviousSession: true,
+  metadata: {},
+  showWelcomeScreen: false,
+  defaultLanguage: 'es',
+  initialMessages: [
+    'Hola! 👋',
+    'Como puedo ayudarte hoy?'
+  ],
+  i18n: {
+    es: {
+      title: 'Hola! soy Turbo 👋',
+      subtitle: "La rapidez y la atencion que necesitas 24/7.",
+      footer: '',
+      getStarted: 'New Conversation',
+      inputPlaceholder: 'Escriba su mensaje aquí..',
+    },
+  },
+    }); 
+    </script>
+  
+</body>
+</html>

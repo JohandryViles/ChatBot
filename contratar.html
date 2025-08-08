@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contratar Plan - TurboNet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="turbonetlogo.png" alt="TurboNet-logo" width="8%">
+    <nav>
+      <a href="prueba.html#planes">Volver a planes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="detalle-plan">
+      <div class="plan-detalle">
+        <!-- Los detalles del plan se cargarán aquí dinámicamente -->
+      </div>
+      
+      <div class="formulario-contrato">
+        <h2>Completa tus datos</h2>
+        <form id="form-contrato">
+          <input type="text" name="nombre-completo" placeholder="Nombre completo" required>
+          <input type="tel" name="telefono" placeholder="Teléfono" required>
+          <input type="email" name="email" placeholder="Correo electrónico" required>
+          <input type="text" name="direccion" placeholder="Dirección de instalación" required>
+          <input type="hidden" name="plan-seleccionado" id="plan-seleccionado">
+          <button type="submit">Confirmar contratación</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- Modal de confirmación (añadir esto antes del cierre del body) -->
+  <div id="modal-confirmacion" class="modal">
+    <div class="modal-contenido">
+      <p>¡Gracias por contratar! Nos pondremos en contacto contigo pronto.</p>
+      <button id="cerrar-modal">Aceptar</button>
+    </div>
+  </div>
+
+
+  <footer>
+    <p>© 2024 TurboNet – Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="contratar.js"></script>
+</body>
+</html>

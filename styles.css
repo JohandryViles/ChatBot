@@ -1,0 +1,629 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+header {
+  background: #004a99;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+#hero {
+  background: url('hero-bg.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+section {
+  padding: 2rem 1rem;
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+/* Agrega esto al final de tu archivo styles.css */
+
+/* Estilos para las tarjetas similares a la imagen */
+.plan-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  width: 280px;
+  margin: 0 10px;
+  text-align: center;
+  position: relative;
+  scroll-snap-align: start;
+  flex: 0 0 280px;
+}
+
+.plan-card h3 {
+  font-size: 1.5em;
+  color: #004a99;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.plan-card p {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.plan-card p strong {
+  font-size: 1.4em;
+  color: #004a99;
+  display: block;
+  margin-top: 5px;
+}
+
+.plan-card ul {
+  text-align: left;
+  margin: 20px 0;
+  padding-left: 15px;
+}
+
+.plan-card li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 15px;
+}
+
+.plan-card li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #ffffff;
+}
+
+.plan-card button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: auto;
+  padding-top: auto;
+  width: 100%;
+
+}
+
+.plan-card button:hover {
+  background: #003366;
+}
+
+/* Mejoras para el slider */
+.slider-window {
+  width: 300px;
+  margin: 0 auto;
+}
+
+.planes-container {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+#planes {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#planes h2 {
+  margin-bottom: 30px;
+  color: #004a99;
+  font-size: 2em;
+}
+
+.slider-arrow {
+  background: #004a99;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.slider-arrow:hover {
+  background: #003366;
+}
+
+/* Ajustes para la sección hero */
+#hero {
+  background: linear-gradient(rgba(0, 74, 153, 0.8), rgba(0, 74, 153, 0.8)), 
+              url('hero-bg.jpg') center/cover no-repeat;
+  padding: 80px 20px;
+}
+
+#hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+#hero button {
+  background: white;
+  color: #004a99;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#hero button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para las otras secciones */
+#ventajas {
+  background: #f8f9fa;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#ventajas h2 {
+  color: #004a99;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+#ventajas ul {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  display: inline-block;
+}
+
+#ventajas li {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+#contacto {
+  background: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#contacto h2 {
+  color: #004a99;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+#contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#contact-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+#contact-form button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+#contact-form button:hover {
+  background: #003366;
+}
+.slider-arrows {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+/* Slider styles */
+.slider-window {
+  overflow: hidden;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.planes-container {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.plan-card {
+  flex: 0 0 280px; /* Ancho fijo para cada tarjeta */
+  scroll-snap-align: start;
+  margin: 0;
+}
+
+.slider-arrows {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.slider-arrow {
+  background: #0077c2;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.slider-arrow:hover {
+  background: #005fa3;
+  transform: scale(1.1);
+}
+
+/* Asegurar que solo se vea una tarjeta a la vez en móvil */
+@media (max-width: 768px) {
+  .slider-window {
+    width: 300px;
+  }
+  
+  .planes-container {
+    gap: 0;
+  }
+}/* Slider styles */
+.slider-arrow:disabled {
+  background: #cccccc !important;
+  transform: none !important;
+  cursor: not-allowed !important;
+}
+
+.slider-arrow:disabled:hover {
+  background: #cccccc !important;
+}
+/* Slider styles */
+.slider-wrapper {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.slider-window {
+  overflow: hidden;
+  width: calc(100% - 80px); /* Deja espacio para las flechas */
+  margin: 0 auto;
+}
+
+.planes-container {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.plan-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  margin: 0;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #0077c2;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.slider-arrow:hover {
+  background: #005fa3;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.slider-arrow.left {
+  left: 10px;
+}
+
+.slider-arrow.right {
+  right: 10px;
+}
+
+.slider-arrow:disabled {
+  background: #cccccc !important;
+  transform: translateY(-50%) !important;
+  cursor: not-allowed !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .slider-window {
+    width: calc(100% - 60px);
+  }
+  
+  .slider-arrow {
+    width: 35px;
+    height: 35px;
+  }
+}
+/* Estilos para la página de contratación */
+#detalle-plan {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.plan-detalle {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.formulario-contrato {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.formulario-contrato h2 {
+  color: #004a99;
+  margin-bottom: 20px;
+}
+
+#form-contrato input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+#form-contrato button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+#form-contrato button:hover {
+  background: #003366;
+}
+
+.precio-normal {
+  font-weight: bold;
+  color: #004a99;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  #detalle-plan {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+/* Estilos para la sección de ventajas mejorada */
+.ventajas-container {
+  display: 1;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.ventajas-list {
+  flex: 1;
+  min-width: 300px;
+}
+
+.noticias-turbonet {
+  flex: 1;
+  min-width: 300px;
+}
+
+.noticias-turbonet h3 {
+  color: #004a99;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  padding-bottom: 10px;
+}
+
+.noticia-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.noticia-card h4 {
+  color: #004a99;
+  margin-bottom: 8px;
+  font-size: 1.2em;
+}
+
+.noticia-fecha {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.noticia-card p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.leer-mas {
+  color: #004a99;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.leer-mas:hover {
+  color: #003366;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .ventajas-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.destacado {
+  background: #fff;
+  color: #003366;
+  font-size: 0.8em;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin: 24px auto;
+  max-width: 1000px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,74,153,0.06);
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  font-style: italic;
+}
+.destacado button {
+  background: none;
+  color: #003366;
+  font-size: 0.8em;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+  max-width: none;
+  text-align: inherit;
+  box-shadow: none;
+  font-weight: bold;
+  letter-spacing: 0.2px;
+  font-style: italic;
+  cursor: pointer;
+}
+
+/* Estilos para el modal de confirmación */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-contenido {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-contenido p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.modal-contenido button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.modal-contenido button:hover {
+  background: #003366;
+  transform: translateY(-2px);
+}
+
+
